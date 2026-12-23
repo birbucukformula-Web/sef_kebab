@@ -113,7 +113,7 @@ export default function Footer() {
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-8">
             <p className="eyebrow text-[#C8511A]/60 mb-0">Presented by</p>
             <a
-              href="https://birbucukadanaformula.com/"
+              href="https://birbucukadanatemren.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 group cursor-pointer"
@@ -123,7 +123,7 @@ export default function Footer() {
               </div>
               <div className="text-left">
                 <p className="font-display text-sm tracking-[4px] text-[#1C1C1C]/60 group-hover:text-[#1C1C1C]/80 transition-colors duration-300">
-                  1.5 ADANA FORMULA
+                  1.5 ADANA TEMREN
                 </p>
                 <p className="font-accent text-[8px] tracking-[4px] uppercase text-[#C8511A]/40 mt-1">
                   Digital · Design · Development
